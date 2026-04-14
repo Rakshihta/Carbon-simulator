@@ -112,7 +112,7 @@ Otherwise, the app will show a dataset loading error.
 
 ### Dataset not loading
 
-✔ Place CSV file inside:
+Place CSV file inside:
 
 ```
 public/
